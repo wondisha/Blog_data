@@ -7,7 +7,10 @@ This repository automatically pulls my latest posts from [Medium (@wondts)](http
 ---
 
 ## Latest Medium Articles
+## Recommended from the Archive
 
+<!-- RELATED-POSTS:START -->
+<!-- RELATED-POSTS:END -->
 <!-- MEDIUM-POSTS:START -->
 - [Snowflake in 2026: More Building](https://medium.com/@wondts/snowflake-in-2026-more-building-6cc6d52367b6?source=rss-ddd2e99cf804------2) — *2026-12-23*
 - [I Built an AI Agent That Finds What’s Costing You Money in Snowflake, and Fixes It Only After I…](https://medium.com/@wondts/i-built-an-ai-agent-that-finds-whats-costing-you-money-in-snowflake-and-fixes-it-only-after-i-adad6acba465?source=rss-ddd2e99cf804------2) — *2026-12-16*
