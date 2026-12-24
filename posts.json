@@ -56,6 +56,19 @@
     "tags": []
   },
   {
+    "title": "Adaptive Compute",
+    "link": "https://medium.com/@wondts/adaptive-compute-409bfad6062c",
+    "published": "2026-06-20",
+    "thumbnail": null,
+    "tags": [
+      "snowflake",
+      "adaptive compute",
+      "adaptive warehouse",
+      "compute",
+      "data engineering"
+    ]
+  },
+  {
     "title": "Virtual Columns (General Availability)",
     "link": "https://medium.com/@wondts/virtual-columns-general-availability-603bc81b682a?source=rss-ddd2e99cf804------2",
     "published": "2026-06-03",
@@ -68,18 +81,5 @@
     "published": "2026-05-17",
     "thumbnail": "https://cdn-images-1.medium.com/max/537/1*nrSDG0QuqmV9kW3hAsQ8uw.png",
     "tags": []
-  },
-  {
-    "title": "Adaptive Compute",
-    "link": "https://medium.com/@wondts/adaptive-compute-409bfad6062c",
-    "published": "2026-06-20",
-    "thumbnail": null,
-    "tags": [
-      "snowflake",
-      "adaptive compute",
-      "adaptive warehouse",
-      "compute",
-      "data engineering"
-    ]
   }
 ]
